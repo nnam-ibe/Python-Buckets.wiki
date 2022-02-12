@@ -20,7 +20,7 @@ After setting up ssh, disable login as root and user login with the following
 
 ### Install UFW
 Be sure to run these all at once before restarting the service, or you could lock yourself out of the box.
-```
+```bash
 sudo apt-get install ufw
 sudo ufw default allow outgoing
 sudo ufw default deny incoming
